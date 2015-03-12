@@ -1,0 +1,1 @@
+This page contains detailed descriptions about the algorithms used in pyrate.
