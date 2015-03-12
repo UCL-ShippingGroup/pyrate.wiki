@@ -2,6 +2,7 @@ This wiki contains information on how to use pyrate, the python platform for ana
 
 ##  Guide for users
 * platform functionality
+* installation requirements
 * data repositories
 * how to invoke the different tools
 * typical workflow examples
